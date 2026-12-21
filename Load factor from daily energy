@@ -1,0 +1,7 @@
+energy = float(input("Enter daily energy in kWh: "))
+peak = float(input("Enter peak demand in kW: "))
+
+average = energy / 24
+LF = average / peak
+
+print("Load Factor =", LF * 100, "%")
