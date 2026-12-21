@@ -1,0 +1,6 @@
+Pin = float(input("Enter input power: "))
+Pout = float(input("Enter output power: "))
+
+efficiency = (Pout / Pin) * 100
+
+print("Transformer Efficiency =", efficiency, "%")
