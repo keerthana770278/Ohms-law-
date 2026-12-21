@@ -1,0 +1,7 @@
+energy = float(input("Enter generated energy in MWh: "))
+capacity = float(input("Enter plant capacity in MW: "))
+hours = float(input("Enter total hours: "))
+
+CF = energy / (capacity * hours) * 100
+
+print("Capacity Factor =", CF, "%")
