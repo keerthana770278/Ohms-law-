@@ -1,0 +1,6 @@
+P = float(input("Enter generator output power: "))
+V = float(input("Enter terminal voltage: "))
+
+I = P / V
+
+print("Armature Current =", I, "A")
