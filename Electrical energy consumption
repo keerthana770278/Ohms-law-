@@ -1,0 +1,6 @@
+P = float(input("Enter power in watts: "))
+t = float(input("Enter usage hours: "))
+
+energy = (P * t) / 1000
+
+print("Energy Consumption =", energy, "kWh")
