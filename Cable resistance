@@ -1,0 +1,7 @@
+rho = float(input("Enter resistivity: "))
+L = float(input("Enter cable length in metres: "))
+A = float(input("Enter cross-sectional area in mm2: "))
+
+R = rho * L / A
+
+print("Cable Resistance =", R, "Ohms")
