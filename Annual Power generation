@@ -1,0 +1,6 @@
+capacity = float(input("Enter plant capacity in MW: "))
+hours = float(input("Enter daily operating hours: "))
+
+energy = capacity * hours * 365
+
+print("Annual Generation =", energy, "MWh")
