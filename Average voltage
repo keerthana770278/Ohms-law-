@@ -1,0 +1,7 @@
+import math
+
+Vm = float(input("Enter peak voltage: "))
+
+Vavg = Vm / math.pi
+
+print("Half Wave Average Voltage =", Vavg, "V")
