@@ -1,0 +1,7 @@
+Vp = float(input("Enter primary voltage: "))
+Np = float(input("Enter primary turns: "))
+Ns = float(input("Enter secondary turns: "))
+
+Vs = Vp * Ns / Np
+
+print("Secondary Voltage =", Vs, "V")
