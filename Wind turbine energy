@@ -1,0 +1,6 @@
+P = float(input("Enter turbine power in kW: "))
+t = float(input("Enter operating hours: "))
+
+energy = P * t
+
+print("Wind Energy =", energy, "kWh")
