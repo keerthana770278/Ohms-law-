@@ -1,0 +1,8 @@
+import math
+
+V = float(input("Enter line voltage: "))
+I = float(input("Enter line current: "))
+
+S = math.sqrt(3) * V * I
+
+print("Apparent Power =", S, "VA")
