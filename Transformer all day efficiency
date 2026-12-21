@@ -1,0 +1,6 @@
+output = float(input("Enter total output energy in kWh: "))
+input_energy = float(input("Enter total input energy in kWh: "))
+
+eff = (output / input_energy) * 100
+
+print("All Day Efficiency =", eff, "%")
