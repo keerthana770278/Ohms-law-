@@ -1,0 +1,8 @@
+input_power = float(input("Hydraulic input power (kW): "))
+output_power = float(input("Electrical output power (kW): "))
+
+if input_power > 0 and 0 <= output_power <= input_power:
+    efficiency = output_power / input_power * 100
+    print("Efficiency:", efficiency, "%")
+else:
+    print("Invalid values")
