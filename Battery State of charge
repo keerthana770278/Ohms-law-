@@ -1,0 +1,6 @@
+remaining = float(input("Enter remaining battery capacity in Ah: "))
+total = float(input("Enter total battery capacity in Ah: "))
+
+SOC = (remaining / total) * 100
+
+print("Battery SOC =", SOC, "%")
