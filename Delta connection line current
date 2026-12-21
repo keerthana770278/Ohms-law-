@@ -1,0 +1,9 @@
+import math
+
+Vph = float(input("Enter phase voltage: "))
+Rph = float(input("Enter phase resistance: "))
+
+Iph = Vph / Rph
+IL = math.sqrt(3) * Iph
+
+print("Line Current =", IL, "A")
