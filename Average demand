@@ -1,0 +1,5 @@
+loads = [10, 15, 20, 12, 18]
+
+average = sum(loads) / len(loads)
+
+print("Average Demand =", average, "kW")
