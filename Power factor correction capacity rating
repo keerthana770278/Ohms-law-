@@ -1,0 +1,12 @@
+import math
+
+P = float(input("Enter active power in watts: "))
+pf1 = float(input("Enter initial power factor: "))
+pf2 = float(input("Enter target power factor: "))
+
+phi1 = math.acos(pf1)
+phi2 = math.acos(pf2)
+
+Qc = P * (math.tan(phi1) - math.tan(phi2))
+
+print("Required Capacitor Rating =", Qc, "VAR")
