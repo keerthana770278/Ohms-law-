@@ -1,0 +1,9 @@
+import math
+
+pf = float(input("Enter power factor: "))
+
+if 0 < pf <= 1:
+    angle = math.degrees(math.acos(pf))
+    print("Power factor angle:", angle, "degrees")
+else:
+    print("Power factor must be between 0 and 1")
