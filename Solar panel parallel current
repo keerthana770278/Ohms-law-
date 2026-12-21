@@ -1,0 +1,6 @@
+n = int(input("Enter number of panels in parallel: "))
+I = float(input("Enter current of one panel: "))
+
+total = n * I
+
+print("Total Current =", total, "A")
