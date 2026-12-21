@@ -1,0 +1,8 @@
+R = float(input("Enter resistance: "))
+XL = float(input("Enter inductive reactance: "))
+XC = float(input("Enter capacitive reactance: "))
+
+X = XL - XC
+Z = (R**2 + X**2)**0.5
+
+print("Total Impedance =", Z, "Ohms")
