@@ -1,0 +1,10 @@
+Vin = float(input("Input voltage (V): "))
+Iin = float(input("Input current (A): "))
+Pout = float(input("Output power (W): "))
+
+Pin = Vin * Iin
+
+if Pin > 0 and 0 <= Pout <= Pin:
+    print("Efficiency:", Pout / Pin * 100, "%")
+else:
+    print("Invalid values")
