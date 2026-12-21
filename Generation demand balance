@@ -1,0 +1,13 @@
+generation = float(input("Enter total generation (MW): "))
+demand = float(input("Enter total demand (MW): "))
+
+balance = generation - demand
+
+print("Power balance:", balance, "MW")
+
+if balance > 0:
+    print("Generation surplus")
+elif balance < 0:
+    print("Generation deficit")
+else:
+    print("Generation equals demand")
