@@ -1,0 +1,8 @@
+N = float(input("Enter generator speed (RPM): "))
+P = int(input("Enter number of poles: "))
+
+if N >= 0 and P > 0 and P % 2 == 0:
+    f = N * P / 120
+    print("Generated frequency:", f, "Hz")
+else:
+    print("Enter valid speed and an even pole count")
