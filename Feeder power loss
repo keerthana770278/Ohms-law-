@@ -1,0 +1,6 @@
+I = float(input("Enter feeder current: "))
+R = float(input("Enter feeder resistance: "))
+
+loss = I * I * R
+
+print("Feeder Power Loss =", loss, "W")
