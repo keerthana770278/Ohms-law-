@@ -1,0 +1,6 @@
+Ah = float(input("Enter battery capacity in Ah: "))
+I = float(input("Enter load current in A: "))
+
+time = Ah / I
+
+print("Ideal Discharge Time =", time, "hours")
