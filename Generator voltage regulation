@@ -1,0 +1,6 @@
+Vnl = float(input("Enter no load voltage: "))
+Vfl = float(input("Enter full load voltage: "))
+
+reg = ((Vnl - Vfl) / Vfl) * 100
+
+print("Voltage Regulation =", reg, "%")
