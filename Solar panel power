@@ -1,0 +1,6 @@
+V = float(input("Enter solar panel voltage: "))
+I = float(input("Enter solar panel current: "))
+
+P = V * I
+
+print("Solar Power =", P, "W")
