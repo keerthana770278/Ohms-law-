@@ -1,0 +1,5 @@
+R = float(input("Enter resistance: "))
+
+G = 1 / R
+
+print("Conductance =", G, "Siemens")
