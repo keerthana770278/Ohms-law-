@@ -1,0 +1,7 @@
+total_load = float(input("Enter total load (MW): "))
+
+g1 = 0.6 * total_load
+g2 = 0.4 * total_load
+
+print("Generator 1:", g1, "MW")
+print("Generator 2:", g2, "MW")
