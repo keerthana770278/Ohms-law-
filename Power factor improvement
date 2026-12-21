@@ -1,0 +1,15 @@
+import math
+
+P = float(input("Enter active power (kW): "))
+pf1 = float(input("Enter initial power factor: "))
+pf2 = float(input("Enter improved power factor: "))
+
+if P >= 0 and 0 < pf1 <= 1 and 0 < pf2 <= 1 and pf2 >= pf1:
+    Q1 = P * math.tan(math.acos(pf1))
+    Q2 = P * math.tan(math.acos(pf2))
+
+    print("Initial reactive power:", Q1, "kVAR")
+    print("Final reactive power:", Q2, "kVAR")
+    print("Required compensation:", Q1 - Q2, "kVAR")
+else:
+    print("Enter valid values")
