@@ -1,0 +1,8 @@
+available = float(input("Enter available generation (MW): "))
+demand = float(input("Enter system demand (MW): "))
+
+if available >= demand >= 0:
+    reserve = available - demand
+    print("Spinning reserve:", reserve, "MW")
+else:
+    print("Check generation and demand values")
