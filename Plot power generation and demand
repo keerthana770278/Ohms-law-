@@ -1,0 +1,16 @@
+import matplotlib.pyplot as plt
+
+hours = list(range(1, 7))
+
+generation = [100, 120, 130, 140, 150, 160]
+demand = [90, 110, 125, 135, 145, 155]
+
+plt.plot(hours, generation, marker='o', label="Generation")
+plt.plot(hours, demand, marker='s', label="Demand")
+
+plt.xlabel("Hour")
+plt.ylabel("Power (MW)")
+plt.title("Generation and Demand Comparison")
+plt.legend()
+plt.grid()
+plt.show()
