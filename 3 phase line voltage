@@ -1,0 +1,7 @@
+import math
+
+Vph = float(input("Enter phase voltage: "))
+
+VL = math.sqrt(3) * Vph
+
+print("Line Voltage =", VL, "V")
