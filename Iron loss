@@ -1,0 +1,6 @@
+hysteresis = float(input("Enter hysteresis loss: "))
+eddy = float(input("Enter eddy current loss: "))
+
+total = hysteresis + eddy
+
+print("Iron Loss =", total, "W")
