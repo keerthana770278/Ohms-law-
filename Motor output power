@@ -1,0 +1,8 @@
+input_power = float(input("Enter motor input power (kW): "))
+efficiency = float(input("Enter efficiency (%): "))
+
+if input_power >= 0 and 0 <= efficiency <= 100:
+    output = input_power * efficiency / 100
+    print("Motor output power:", output, "kW")
+else:
+    print("Invalid input")
