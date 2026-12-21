@@ -1,0 +1,7 @@
+loads = [10, 15, 20, 12]
+
+system_peak = 40
+
+diversity = sum(loads) / system_peak
+
+print("Diversity Factor =", diversity)
