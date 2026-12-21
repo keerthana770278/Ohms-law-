@@ -1,0 +1,7 @@
+units = float(input("Enter energy consumption (kWh): "))
+rate = float(input("Enter cost per unit (Rs): "))
+
+if units >= 0 and rate >= 0:
+    print("Electricity cost: Rs.", units * rate)
+else:
+    print("Enter valid values")
