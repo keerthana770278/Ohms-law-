@@ -1,0 +1,8 @@
+capacity = float(input("Total available capacity (MW): "))
+demand = float(input("System demand (MW): "))
+
+if capacity > 0 and 0 <= demand <= capacity:
+    reserve = capacity - demand
+    print("Reserve percentage:", reserve / capacity * 100, "%")
+else:
+    print("Invalid values")
