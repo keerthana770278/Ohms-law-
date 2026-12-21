@@ -1,0 +1,6 @@
+uptime = float(input("Enter operating hours: "))
+downtime = float(input("Enter outage hours: "))
+
+availability = uptime / (uptime + downtime) * 100
+
+print("System Availability =", availability, "%")
