@@ -1,0 +1,6 @@
+V = float(input("Enter voltage: "))
+R = float(input("Enter resistance: "))
+
+I = V / R
+
+print("Current =", I, "A")
