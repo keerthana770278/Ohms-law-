@@ -1,0 +1,7 @@
+rated = float(input("Enter rated frequency: "))
+actual = float(input("Enter actual frequency: "))
+
+deviation = abs(rated - actual)
+percentage = deviation / rated * 100
+
+print("Frequency Deviation =", percentage, "%")
