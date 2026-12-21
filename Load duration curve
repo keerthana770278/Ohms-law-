@@ -1,0 +1,12 @@
+import matplotlib.pyplot as plt
+
+load = [20, 30, 25, 45, 50, 35, 60, 40]
+
+sorted_load = sorted(load, reverse=True)
+
+plt.plot(range(1, len(load)+1), sorted_load, marker='o')
+plt.xlabel("Duration interval")
+plt.ylabel("Load (kW)")
+plt.title("Load Duration Curve")
+plt.grid()
+plt.show()
