@@ -1,0 +1,8 @@
+import math
+
+f = float(input("Enter frequency: "))
+L = float(input("Enter inductance: "))
+
+XL = 2 * math.pi * f * L
+
+print("Inductive Reactance =", XL, "Ohms")
