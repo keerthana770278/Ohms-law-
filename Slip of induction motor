@@ -1,0 +1,6 @@
+Ns = float(input("Enter synchronous speed: "))
+Nr = float(input("Enter rotor speed: "))
+
+slip = ((Ns - Nr) / Ns) * 100
+
+print("Slip =", slip, "%")
