@@ -1,0 +1,6 @@
+Vs = float(input("Enter sending voltage: "))
+Vr = float(input("Enter receiving voltage: "))
+
+regulation = ((Vs - Vr) / Vr) * 100
+
+print("Voltage Regulation =", regulation, "%")
