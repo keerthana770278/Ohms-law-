@@ -1,0 +1,6 @@
+I = float(input("Enter cable current: "))
+R = float(input("Enter cable resistance: "))
+
+loss = I**2 * R
+
+print("Cable Power Loss =", loss, "W")
