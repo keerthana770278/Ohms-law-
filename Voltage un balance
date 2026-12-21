@@ -1,0 +1,13 @@
+V1 = float(input("Enter R phase voltage: "))
+V2 = float(input("Enter Y phase voltage: "))
+V3 = float(input("Enter B phase voltage: "))
+
+average = (V1 + V2 + V3) / 3
+
+deviation = max(abs(V1-average),
+                abs(V2-average),
+                abs(V3-average))
+
+unbalance = (deviation / average) * 100
+
+print("Voltage Unbalance =", unbalance, "%")
