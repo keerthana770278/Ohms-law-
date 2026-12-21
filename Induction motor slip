@@ -1,0 +1,8 @@
+Ns = float(input("Enter synchronous speed (RPM): "))
+Nr = float(input("Enter rotor speed (RPM): "))
+
+if Ns > 0 and 0 <= Nr <= Ns:
+    slip = (Ns - Nr) / Ns * 100
+    print("Motor slip:", slip, "%")
+else:
+    print("Invalid motor speeds")
