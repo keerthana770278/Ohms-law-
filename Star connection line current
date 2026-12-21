@@ -1,0 +1,6 @@
+Vph = float(input("Enter phase voltage: "))
+Rph = float(input("Enter phase resistance: "))
+
+Iph = Vph / Rph
+
+print("Line Current =", Iph, "A")
