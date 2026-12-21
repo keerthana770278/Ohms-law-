@@ -1,0 +1,8 @@
+import math
+
+R = float(input("Enter resistance: "))
+X = float(input("Enter reactance: "))
+
+angle = math.degrees(math.atan(X / R))
+
+print("Impedance Angle =", angle, "degrees")
