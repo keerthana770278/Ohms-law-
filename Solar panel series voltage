@@ -1,0 +1,6 @@
+n = int(input("Enter number of panels in series: "))
+V = float(input("Enter voltage of one panel: "))
+
+total = n * V
+
+print("Total Voltage =", total, "V")
