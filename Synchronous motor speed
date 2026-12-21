@@ -1,0 +1,6 @@
+f = float(input("Enter frequency: "))
+poles = int(input("Enter number of poles: "))
+
+speed = (120 * f) / poles
+
+print("Synchronous Speed =", speed, "RPM")
