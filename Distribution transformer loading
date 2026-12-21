@@ -1,0 +1,6 @@
+load = float(input("Enter present load in kVA: "))
+capacity = float(input("Enter transformer capacity in kVA: "))
+
+loading = (load / capacity) * 100
+
+print("Transformer Loading =", loading, "%")
