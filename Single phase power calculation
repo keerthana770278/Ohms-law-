@@ -1,0 +1,7 @@
+V = float(input("Enter voltage: "))
+I = float(input("Enter current: "))
+PF = float(input("Enter power factor: "))
+
+P = V * I * PF
+
+print("Active Power =", P, "Watts")
