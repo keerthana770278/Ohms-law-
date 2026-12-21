@@ -1,0 +1,6 @@
+P = float(input("Enter solar panel power in watts: "))
+hours = float(input("Enter sunlight hours: "))
+
+energy = (P * hours) / 1000
+
+print("Daily Energy =", energy, "kWh")
