@@ -1,0 +1,6 @@
+units = float(input("Enter electricity units: "))
+rate = float(input("Enter cost per unit: "))
+
+bill = units * rate
+
+print("Total Electricity Bill = Rs.", bill)
