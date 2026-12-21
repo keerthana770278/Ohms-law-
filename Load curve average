@@ -1,0 +1,6 @@
+loads = [20, 25, 30, 35, 40, 45, 50, 55]
+
+average = sum(loads) / len(loads)
+
+print("Average load:", average, "kW")
+print("Peak load:", max(loads), "kW")
