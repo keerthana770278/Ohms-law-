@@ -1,0 +1,9 @@
+import math
+
+V = float(input("Enter line voltage: "))
+I = float(input("Enter line current: "))
+angle = float(input("Enter phase angle: "))
+
+Q = math.sqrt(3) * V * I * math.sin(math.radians(angle))
+
+print("Reactive Power =", Q, "VAR")
