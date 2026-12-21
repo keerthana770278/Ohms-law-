@@ -1,0 +1,8 @@
+import math
+
+f = float(input("Enter frequency: "))
+C = float(input("Enter capacitance: "))
+
+XC = 1 / (2 * math.pi * f * C)
+
+print("Capacitive Reactance =", XC, "Ohms")
