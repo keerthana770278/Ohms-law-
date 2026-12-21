@@ -1,0 +1,8 @@
+P = float(input("Active power (kW): "))
+S = float(input("Apparent power (kVA): "))
+
+if S > 0 and 0 <= P <= S:
+    pf = P / S
+    print("Power factor:", pf)
+else:
+    print("Invalid values")
