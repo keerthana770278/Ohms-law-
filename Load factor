@@ -1,0 +1,8 @@
+maximum_demand = float(input("Enter maximum demand (kW): "))
+average_load = float(input("Enter average load (kW): "))
+
+if maximum_demand > 0:
+    load_factor = average_load / maximum_demand * 100
+    print("Load factor:", load_factor, "%")
+else:
+    print("Maximum demand must be positive")
