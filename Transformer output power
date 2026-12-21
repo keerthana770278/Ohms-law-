@@ -1,0 +1,7 @@
+V = float(input("Enter secondary voltage: "))
+I = float(input("Enter secondary current: "))
+PF = float(input("Enter power factor: "))
+
+P = V * I * PF
+
+print("Output Power =", P, "W")
