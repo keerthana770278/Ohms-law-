@@ -1,0 +1,11 @@
+input_power = float(input("Enter input power (kW): "))
+output_power = float(input("Enter output power (kW): "))
+
+if input_power > 0 and 0 <= output_power <= input_power:
+    loss = input_power - output_power
+    percentage = loss / input_power * 100
+
+    print("Power loss:", loss, "kW")
+    print("Loss percentage:", percentage, "%")
+else:
+    print("Invalid input")
