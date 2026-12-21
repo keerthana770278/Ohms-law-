@@ -1,0 +1,5 @@
+loads = [10, 15, 20, 12, 18]
+
+maximum = max(loads)
+
+print("Maximum Demand =", maximum, "kW")
