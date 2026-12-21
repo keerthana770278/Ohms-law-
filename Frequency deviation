@@ -1,0 +1,6 @@
+actual = float(input("Enter actual frequency: "))
+rated = float(input("Enter rated frequency: "))
+
+deviation = actual - rated
+
+print("Frequency Deviation =", deviation, "Hz")
