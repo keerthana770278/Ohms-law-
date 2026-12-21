@@ -1,0 +1,10 @@
+import math
+
+P = float(input("Enter active power in kW: "))
+pf1 = float(input("Enter initial power factor: "))
+pf2 = float(input("Enter target power factor: "))
+
+Qc = P * (math.tan(math.acos(pf1)) -
+          math.tan(math.acos(pf2)))
+
+print("Capacitor Rating =", Qc, "kVAR")
