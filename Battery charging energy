@@ -1,0 +1,6 @@
+V = float(input("Enter battery voltage: "))
+Ah = float(input("Enter charged capacity in Ah: "))
+
+energy = V * Ah
+
+print("Charging Energy =", energy, "Wh")
