@@ -1,0 +1,9 @@
+import math
+
+P = float(input("Enter power in watts: "))
+V = float(input("Enter line voltage: "))
+PF = float(input("Enter power factor: "))
+
+I = P / (math.sqrt(3) * V * PF)
+
+print("Line Current =", I, "A")
