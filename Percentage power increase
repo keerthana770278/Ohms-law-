@@ -1,0 +1,6 @@
+old = float(input("Enter old power: "))
+new = float(input("Enter new power: "))
+
+increase = ((new - old) / old) * 100
+
+print("Power Increase =", increase, "%")
