@@ -1,0 +1,6 @@
+input_power = float(input("Enter input power: "))
+loss = float(input("Enter power loss: "))
+
+percentage = (loss / input_power) * 100
+
+print("Percentage Loss =", percentage, "%")
