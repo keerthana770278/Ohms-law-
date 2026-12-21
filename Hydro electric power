@@ -1,0 +1,10 @@
+rho = 1000
+g = 9.81
+
+Q = float(input("Enter water flow rate in m3/s: "))
+H = float(input("Enter head in metres: "))
+eff = float(input("Enter efficiency as decimal: "))
+
+P = rho * g * Q * H * eff
+
+print("Hydro Power =", P, "W")
