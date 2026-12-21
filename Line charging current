@@ -1,0 +1,9 @@
+import math
+
+f = float(input("Enter frequency: "))
+C = float(input("Enter capacitance in farads: "))
+V = float(input("Enter phase voltage: "))
+
+Ic = 2 * math.pi * f * C * V
+
+print("Charging Current =", Ic, "A")
