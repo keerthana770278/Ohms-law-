@@ -1,0 +1,7 @@
+V = float(input("Enter terminal voltage: "))
+Ia = float(input("Enter armature current: "))
+Ra = float(input("Enter armature resistance: "))
+
+Eg = V + Ia * Ra
+
+print("Generated Voltage =", Eg, "V")
