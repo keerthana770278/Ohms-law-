@@ -1,0 +1,6 @@
+individual = float(input("Enter sum of individual maximum demands: "))
+system = float(input("Enter system maximum demand: "))
+
+DF = individual / system
+
+print("Diversity Factor =", DF)
