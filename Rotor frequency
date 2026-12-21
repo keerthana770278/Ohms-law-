@@ -1,0 +1,6 @@
+s = float(input("Enter slip in percentage: "))
+f = float(input("Enter supply frequency: "))
+
+fr = (s / 100) * f
+
+print("Rotor Frequency =", fr, "Hz")
