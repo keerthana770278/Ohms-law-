@@ -1,0 +1,18 @@
+import numpy as np
+import matplotlib.pyplot as plt
+
+t = np.linspace(0, 0.04, 1000)
+
+fundamental = 100 * np.sin(2 * np.pi * 50 * t)
+third = 20 * np.sin(2 * np.pi * 150 * t)
+fifth = 10 * np.sin(2 * np.pi * 250 * t)
+
+total = fundamental + third + fifth
+
+plt.plot(t, total, label="Combined waveform")
+plt.xlabel("Time (seconds)")
+plt.ylabel("Voltage (V)")
+plt.title("Harmonic Waveform")
+plt.legend()
+plt.grid()
+plt.show()
