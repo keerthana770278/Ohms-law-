@@ -1,0 +1,6 @@
+capacity = float(input("Enter battery capacity in Wh: "))
+load = float(input("Enter connected load in W: "))
+
+time = capacity / load
+
+print("Ideal Backup Time =", time, "hours")
