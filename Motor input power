@@ -1,0 +1,11 @@
+import math
+
+V = float(input("Enter line voltage (V): "))
+I = float(input("Enter line current (A): "))
+pf = float(input("Enter power factor: "))
+
+if V > 0 and I >= 0 and 0 <= pf <= 1:
+    P = math.sqrt(3) * V * I * pf
+    print("Motor input power:", P / 1000, "kW")
+else:
+    print("Invalid input")
