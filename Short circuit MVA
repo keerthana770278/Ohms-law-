@@ -1,0 +1,6 @@
+V_kV = float(input("Enter line voltage (kV): "))
+I_kA = float(input("Enter fault current (kA): "))
+
+fault_MVA = 1.732 * V_kV * I_kA
+
+print("Short circuit MVA:", fault_MVA)
