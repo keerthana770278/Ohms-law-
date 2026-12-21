@@ -1,0 +1,8 @@
+input_power = float(input("Enter feeder input power in kW: "))
+loss = float(input("Enter feeder loss in kW: "))
+
+output_power = input_power - loss
+eff = output_power / input_power * 100
+
+print("Output Power =", output_power, "kW")
+print("Efficiency =", eff, "%")
