@@ -1,0 +1,8 @@
+T = float(input("Enter torque in Nm: "))
+N = float(input("Enter speed in RPM: "))
+
+import math
+
+P = (2 * math.pi * N * T) / 60
+
+print("Mechanical Power =", P, "W")
