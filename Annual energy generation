@@ -1,0 +1,9 @@
+power = float(input("Enter plant capacity (MW): "))
+hours = float(input("Enter operating hours per year: "))
+factor = float(input("Enter capacity factor (0 to 1): "))
+
+if power >= 0 and 0 <= hours <= 8760 and 0 <= factor <= 1:
+    energy = power * hours * factor
+    print("Annual generation:", energy, "MWh")
+else:
+    print("Invalid input")
