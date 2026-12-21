@@ -1,0 +1,9 @@
+V_base = float(input("Enter base voltage (V): "))
+S_base = float(input("Enter base power (VA): "))
+V_actual = float(input("Enter actual voltage (V): "))
+
+Z_base = V_base**2 / S_base
+V_pu = V_actual / V_base
+
+print("Base impedance:", Z_base, "ohms")
+print("Voltage in per unit:", V_pu)
