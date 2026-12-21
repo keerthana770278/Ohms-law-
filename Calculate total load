@@ -1,0 +1,9 @@
+n = int(input("Enter number of loads: "))
+
+total = 0
+
+for i in range(n):
+    load = float(input("Enter load in watts: "))
+    total = total + load
+
+print("Total Load =", total, "Watts")
