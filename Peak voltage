@@ -1,0 +1,7 @@
+import math
+
+Vrms = float(input("Enter RMS voltage: "))
+
+Vm = Vrms * math.sqrt(2)
+
+print("Peak Voltage =", Vm, "V")
