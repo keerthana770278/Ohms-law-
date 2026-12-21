@@ -1,0 +1,13 @@
+R = float(input("Enter resistance (ohms): "))
+X = float(input("Enter reactance (ohms): "))
+
+Z = (R**2 + X**2)**0.5
+
+if Z > 0:
+    G = R / Z**2
+    B = -X / Z**2
+    print("Conductance:", G, "S")
+    print("Susceptance:", B, "S")
+    print("Admittance:", (G**2 + B**2)**0.5, "S")
+else:
+    print("Impedance cannot be zero")
