@@ -1,0 +1,6 @@
+Vs = float(input("Enter sending voltage: "))
+Vr = float(input("Enter receiving voltage: "))
+
+drop = ((Vs - Vr) / Vs) * 100
+
+print("Voltage Drop =", drop, "%")
